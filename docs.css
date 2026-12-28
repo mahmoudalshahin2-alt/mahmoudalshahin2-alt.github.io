@@ -1,0 +1,16 @@
+@import url("fonts.css");
+*{box-sizing:border-box}
+body{margin:0;background:#f8f6fc;color:#201c3c;font:600 17px/1.9 Cairo,Arial,sans-serif}
+nav{background:#16162f;padding:13px max(5vw,(100vw - 800px)/2);display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+nav a{color:white;font-size:16px}nav a:first-child{text-decoration:none;font-weight:800;color:#ffd279;margin-right:auto;display:flex;align-items:center;gap:10px}
+main{margin:auto;max-width:865px;background:white;min-height:90vh;border-bottom:6px solid #ffba35}
+article{padding:32px clamp(18px,5vw,52px) 52px}
+h1,h2{line-height:1.4}h1{font-size:clamp(26px,4vw,38px);margin:16px 0}
+h2{font-size:22px;color:#43308b;margin:1.4em 0 .35em}
+p{margin:.6em 0}a{color:#4133a0;overflow-wrap:anywhere;text-underline-offset:4px}
+small{color:#544d6a}ul{padding-inline-start:1.35em}article:target{scroll-margin-top:90px}
+article[lang=en] {line-height:1.75}
+.related{margin-top:30px;border-top:1px solid #c7bfdc;padding-top:18px;display:flex;gap:20px;flex-wrap:wrap}
+body:has(#en:target) #ar,body:has(#ar):not(:has(#en:target)) #en{display:none}
+@supports not selector(:has(*)){#en{display:block!important}}
+@media(max-width:550px){nav{gap:14px}nav a{font-size:14px}nav img{display:none}article{padding-top:22px}body{font-size:16px}small{overflow-wrap:anywhere}}
